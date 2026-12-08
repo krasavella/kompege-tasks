@@ -14,3 +14,5 @@ def f(N):
     return int(r, 7)
 
 print(max([N for N in range(1,10000) if f(N) < 3799]))
+
+# Ответ: 1395

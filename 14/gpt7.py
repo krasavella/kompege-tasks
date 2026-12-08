@@ -19,3 +19,5 @@ for x in (digits+ascii_uppercase)[:27]:
         r = int(x,27) * int(y,27)
         if a % 41 == 0 and x != y:
             print(x,y,r, a//41)
+
+# Ответ: 115447

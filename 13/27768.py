@@ -8,3 +8,5 @@ for ip in net:
     if i.count('1') % 2 == 0:
         k += 1
 print(k)
+
+# Ответ: 2048

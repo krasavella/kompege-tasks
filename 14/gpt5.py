@@ -21,3 +21,5 @@ for x in (digits+ascii_uppercase)[:23]:
         s = int(x,23) + int(y,23)
         if a % 37 == 0:
             print(x,y,s, a//37)
+
+# Ответ: 85989

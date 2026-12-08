@@ -20,3 +20,5 @@ for N in range(0,1000):
     if f(N) > 50:
         print(f(N))
         break
+
+# Ответ: 96

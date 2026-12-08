@@ -16,3 +16,5 @@ def f(N):
     return r
 
 print(max([a for a in range(100000,1000000) if f(a) == '26714']))
+
+# Ответ: 975111

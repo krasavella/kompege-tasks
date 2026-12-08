@@ -18,3 +18,5 @@ for N in range(1,1000):
     if f(N) >= 177:
         print(N)
         break
+
+# Ответ: 8

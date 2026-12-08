@@ -10,3 +10,5 @@ for x in range(3000, 0, -1):
     if k == 60:
         print(x)
         break
+
+# Ответ: 2992

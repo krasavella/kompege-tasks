@@ -9,3 +9,5 @@ for x in permutations('АПЕЛЬСИН', r = 7):
     if ('СЬС' in s) or ('Ь' not in s):
         k += 1
 print(k)
+
+# Ответ: 12240

@@ -8,3 +8,5 @@ i = ceil(log2(N))
 mem1 = ceil(len * i / 8)
 memall = mem1 * cnt
 print(ceil(memall / (1024**2)))
+
+# Ответ: 3344

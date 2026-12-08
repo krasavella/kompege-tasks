@@ -10,3 +10,5 @@ while a > 0:
     x.append(a%190)
     a //= 190
 print(sum(x))
+
+# Ответ: 12150

@@ -8,3 +8,4 @@ for ip in net.hosts():
         break
 print(sum(map(int, str(ip).split('.'))))
 
+# Ответ: 346

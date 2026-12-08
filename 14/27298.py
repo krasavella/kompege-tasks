@@ -10,3 +10,5 @@ for x in (digits + ascii_uppercase + ascii_lowercase)[:40]:
     a = f(f'871{x}291') + f(f'366{x}631') + f(f'973{x}618')
     if a % 39 == 0:
         print(x, a // 13)
+
+# Ответ: 6461195610 при x = A.

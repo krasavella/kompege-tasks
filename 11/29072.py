@@ -10,3 +10,5 @@ for len in range(10000,0,-1):
     if ceil((i * len + 13) / 8) <= mem1:
         print(len)
         break
+
+# Ответ: 1000

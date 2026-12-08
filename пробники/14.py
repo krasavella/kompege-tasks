@@ -3,3 +3,5 @@ for p in range(16,37):
     if x % 12 == 0:
         print(x // 12)
         break
+
+# Ответ: 318836

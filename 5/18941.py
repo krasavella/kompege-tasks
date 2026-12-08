@@ -13,3 +13,5 @@ for N in range(1000,10000):
     if f(N) == 5472:
         print(N)
         break
+
+# Ответ: 9068

@@ -12,3 +12,5 @@ for N in range(10000,0,-1):
     if f(N) <= 113:
         print(f(N))
         break
+
+# Ответ: 108

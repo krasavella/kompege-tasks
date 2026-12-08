@@ -12,3 +12,4 @@ for N in range (1,10000):
         print(N)
         break
 
+# Ответ: 8

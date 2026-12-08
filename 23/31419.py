@@ -9,3 +9,5 @@ def f(a,b,k):
     if s.count('1') >= 1: return f(a+1,b,k) + f(int(s.replace('1', '3')), b, k + 1)
     return f(a+1,b, k)
 print(f(11,94,0))
+
+# Ответ: 191

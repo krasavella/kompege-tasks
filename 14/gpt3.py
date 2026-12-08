@@ -17,3 +17,4 @@ for x in range(10000,1,-1):
         print(x)
         break
 
+# Ответ: 9604

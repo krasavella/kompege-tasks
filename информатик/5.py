@@ -13,3 +13,4 @@ for N in range(10,100):
         print(N)
         break
 
+# Ответ: 25

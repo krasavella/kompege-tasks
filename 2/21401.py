@@ -8,3 +8,5 @@ for x in range(2):
                 f = (x and (z <= w) and not(y))
                 if f == 1:
                     print(x,y,w,z)
+
+# Ответ: xwzy

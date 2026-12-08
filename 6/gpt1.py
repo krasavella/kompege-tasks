@@ -28,3 +28,5 @@ for x in range(-25,25):
         goto(x*k,y*k)
         dot(3, 'red')
 done()
+
+# Ответ: 187

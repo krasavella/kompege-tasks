@@ -20,3 +20,5 @@ print(a[-1][1])
 #   a.append([-f(N), -N])
 # a.sort()
 # print(abs(a[0][1]))
+
+# Ответ: 257

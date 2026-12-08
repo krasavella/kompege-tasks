@@ -9,3 +9,5 @@ for len in range (1,1000):
     if ceil(i * len / 8) * cnt >= mem:
         print(len)
         break
+
+# Ответ: 415

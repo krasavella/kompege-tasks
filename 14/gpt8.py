@@ -21,3 +21,5 @@ for x in range(1,50001):
         a //= 13
     if sum(int(c, 13) for c in f) % 5 == 0 and k == 51:
         print(x)
+
+# Ответ: 49947

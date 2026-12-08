@@ -10,3 +10,5 @@ while a > 0:
     f = str(a%5) + f
     a //= 5
 print(f.count('4'))
+
+# Ответ: 1011

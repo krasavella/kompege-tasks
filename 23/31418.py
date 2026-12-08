@@ -9,3 +9,5 @@ def f(a,b):
     n = s.count('1')
     return f(a + 1,b) + f(a + n,b)
 print(f(5,40))
+
+# Ответ: 1463846

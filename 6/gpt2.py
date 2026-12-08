@@ -55,3 +55,5 @@ for x in range(-50,50):
         dot(3,'red')
 
 done()
+
+# Ответ: 216

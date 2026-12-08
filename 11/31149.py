@@ -8,3 +8,5 @@ for i in range(1,100):
     if ceil(i * len / 8) * cnt >= mem:
         print(2**(i - 1) + 1)
         break
+
+# Ответ: 9

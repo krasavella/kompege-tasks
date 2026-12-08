@@ -14,3 +14,4 @@ for x in '0123456789ABCDEFGHIJKLM':
 print(max(p))
             
 
+# Ответ: 38

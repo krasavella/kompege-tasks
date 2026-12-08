@@ -21,3 +21,4 @@ for N in range(1,1000):
         break
 
 
+# Ответ: 26

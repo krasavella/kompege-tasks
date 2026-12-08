@@ -9,3 +9,5 @@ for x in (digits+ascii_uppercase)[:19]:
     a = int(f'7{x}3A2', 19) + int(f'4B2{x}1', 19)
     if a % 17 == 0:
         print(x, a//17)
+
+# Ответ: 90904

@@ -12,3 +12,5 @@ for N in range(1,10000):
     if f(N) >= 200:
         print(N)
         break
+
+# Ответ: 26

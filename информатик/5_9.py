@@ -20,3 +20,4 @@ for N in range(10000,100000):
         print(N)
         break
 
+# Ответ: 11969

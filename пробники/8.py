@@ -7,3 +7,5 @@ for i in product(sorted('СОЛНЦЕ'), repeat = 6):
         s += 1
 
 print(s)
+
+# Ответ: 4025

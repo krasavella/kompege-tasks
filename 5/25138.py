@@ -18,3 +18,4 @@ for N in range(100000,9999,-1):
         print(N)
         break
 
+# Ответ: 99607
