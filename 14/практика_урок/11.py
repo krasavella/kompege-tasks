@@ -1,4 +1,4 @@
-for x in range(10000,1, -1):
+for x in range(10000,0, -1):
     a = 12 * 17**12 + 13 * 17**7 - x
     k = 0
     while a > 0:

@@ -1,4 +1,4 @@
-for x in range(400,10000):
+for x in range(401,10000):
     a = 16**560 + 16**120 - x
     k = 0
     c = hex(a)[2:]
